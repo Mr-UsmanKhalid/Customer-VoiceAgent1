@@ -1,6 +1,6 @@
-agent_name = "quickstart"
-image = "your_username/quickstart:0.1"
-secret_set = "quickstart-secrets"
+agent_name = "customeragent"
+image = "your_username/customeragent:0.1"
+secret_set = "customeragent-secrets"
 agent_profile = "agent-1x"
 
 # RECOMMENDED: Set an image pull secret:
